@@ -1,0 +1,154 @@
+server:
+  port: 8088
+
+meridian:
+  poll-delay-ms: 1800000
+  initial-delay-ms: 15000
+  max-items-per-feed: 8
+  gemini:
+    api-key: ${GEMINI_API_KEY:}
+    model: gemini-3.1-flash-lite
+  firebase:
+    credentials: ${GOOGLE_APPLICATION_CREDENTIALS:}
+    project-id: ${FIREBASE_PROJECT_ID:}
+  feeds:
+    - desk: science
+      subcategory: Astronomy
+      source: ScienceDaily
+      url: https://www.sciencedaily.com/rss/space_time/astronomy.xml
+    - desk: science
+      subcategory: Astronomy
+      source: Phys.org
+      url: https://phys.org/rss-feed/space-news/astronomy/
+    - desk: science
+      subcategory: Astronomy
+      source: Universe Today
+      url: https://www.universetoday.com/feed
+    - desk: science
+      subcategory: Earth
+      source: ScienceDaily
+      url: https://www.sciencedaily.com/rss/earth_climate/earth_science.xml
+    - desk: science
+      subcategory: Earth
+      source: Science News
+      url: https://www.sciencenews.org/feed
+    - desk: science
+      subcategory: Earth
+      source: BBC
+      url: https://feeds.bbci.co.uk/news/science_and_environment/rss.xml
+    - desk: science
+      subcategory: Life sciences
+      source: ScienceDaily
+      url: https://www.sciencedaily.com/rss/plants_animals.xml
+    - desk: science
+      subcategory: Life sciences
+      source: Live Science
+      url: https://www.livescience.com/feeds/all
+    - desk: science
+      subcategory: Life sciences
+      source: Quanta
+      url: https://www.quantamagazine.org/feed/
+    - desk: science
+      subcategory: Physics
+      source: ScienceDaily
+      url: https://www.sciencedaily.com/rss/matter_energy/physics.xml
+    - desk: science
+      subcategory: Physics
+      source: Phys.org
+      url: https://phys.org/rss-feed/physics-news/
+    - desk: science
+      subcategory: Physics
+      source: Wired
+      url: https://www.wired.com/feed/category/science/latest/rss
+    - desk: science
+      subcategory: Flight
+      source: ScienceDaily
+      url: https://www.sciencedaily.com/rss/matter_energy/aviation.xml
+    - desk: science
+      subcategory: Exploration
+      source: ScienceDaily
+      url: https://www.sciencedaily.com/rss/space_time/space_missions.xml
+    - desk: science
+      subcategory: Exploration
+      source: NASA
+      url: https://www.nasa.gov/news-release/feed/
+    - desk: science
+      subcategory: Exploration
+      source: Phys.org
+      url: https://phys.org/rss-feed/space-news/space-exploration/
+    - desk: science
+      subcategory: Exploration
+      source: The Verge
+      url: https://www.theverge.com/rss/science/index.xml
+    - desk: technology
+      subcategory: Artificial intelligence
+      source: ScienceDaily
+      url: https://www.sciencedaily.com/rss/computers_math/artificial_intelligence.xml
+    - desk: technology
+      subcategory: Artificial intelligence
+      source: MIT Technology Review
+      url: https://www.technologyreview.com/topic/artificial-intelligence/feed/
+    - desk: technology
+      subcategory: Artificial intelligence
+      source: IEEE Spectrum
+      url: https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss
+    - desk: technology
+      subcategory: Artificial intelligence
+      source: Phys.org
+      url: https://phys.org/rss-feed/technology-news/machine-learning-ai/
+    - desk: technology
+      subcategory: Computing
+      source: ScienceDaily
+      url: https://www.sciencedaily.com/rss/computers_math.xml
+    - desk: technology
+      subcategory: Computing
+      source: Ars Technica
+      url: https://feeds.arstechnica.com/arstechnica/technology-lab
+    - desk: technology
+      subcategory: Computing
+      source: IEEE Spectrum
+      url: https://spectrum.ieee.org/feeds/topic/computing.rss
+    - desk: technology
+      subcategory: Computing
+      source: The Verge
+      url: https://www.theverge.com/rss/tech/index.xml
+    - desk: technology
+      subcategory: Computing
+      source: BBC
+      url: https://feeds.bbci.co.uk/news/technology/rss.xml
+    - desk: technology
+      subcategory: Computing
+      source: Engadget
+      url: https://www.engadget.com/rss.xml
+    - desk: technology
+      subcategory: Computing
+      source: Ars Technica
+      url: https://feeds.arstechnica.com/arstechnica/gadgets
+    - desk: technology
+      subcategory: Computing
+      source: Wired
+      url: https://www.wired.com/feed/category/gear/latest/rss
+    - desk: technology
+      subcategory: Computing
+      source: MIT Technology Review
+      url: https://www.technologyreview.com/topic/computing/feed/
+    - desk: technology
+      subcategory: Flight
+      source: IEEE Spectrum
+      url: https://spectrum.ieee.org/feeds/topic/aerospace.rss
+    - desk: technology
+      subcategory: Flight
+      source: The Verge
+      url: https://www.theverge.com/rss/transportation/index.xml
+    - desk: technology
+      subcategory: Engineering
+      source: ScienceDaily
+      url: https://www.sciencedaily.com/rss/matter_energy/engineering.xml
+    - desk: technology
+      subcategory: Engineering
+      source: IEEE Spectrum
+      url: https://spectrum.ieee.org/feeds/topic/robotics.rss
+    - desk: technology
+      subcategory: Engineering
+      source: IEEE Spectrum
+      url: https://spectrum.ieee.org/feeds/topic/semiconductors.rss
